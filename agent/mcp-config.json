@@ -10,13 +10,6 @@
       ],
       "disabled": false,
       "directTools": false
-    },
-    "codegraph": {
-      "command": "codegraph",
-      "args": [
-        "serve",
-        "--mcp"
-      ]
     }
   }
 }
