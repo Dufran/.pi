@@ -1,0 +1,13 @@
+{
+	"mcpServers": {
+		"sentry-spotlight": {
+			"command": "npx",
+			"args": ["-y", "--prefer-online", "@spotlightjs/spotlight@latest", "mcp"],
+			"exposure": "codemode"
+		},
+		"figma": {
+			"url": "http://127.0.0.1:3845/mcp",
+			"exposure": "codemode"
+		}
+	}
+}
